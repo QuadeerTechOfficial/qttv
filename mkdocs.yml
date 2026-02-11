@@ -1,0 +1,30 @@
+site_name: QTTV Streaming - Quadeer Tech Guides
+site_description: A comprehensive guide to setting up and using network streaming on VLC Media Player
+copyright: Copyright © 2026 Quadeer Enterprises
+
+theme:
+  name: material
+  custom_dir: overrides
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - toc.integrate
+    - search.suggest
+    - search.highlight
+
+nav:
+  - Home: index.md
+  - Setup Guide:
+    - Prerequisites: setup/prerequisites.md
+    - Installation: setup/installation.md
+    - Set Up Stream - Main Step: setup/server-setup.md
+    - Find IP Address: setup/find-ip.md
+    - Connect Client: setup/client-connect.md
+    - Troubleshooting: troubleshooting.md
+  - Additional Resources: resources.md
+
+markdown_extensions:
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.tabbed
+  - pymdownx.emoji

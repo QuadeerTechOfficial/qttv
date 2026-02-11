@@ -1,0 +1,79 @@
+# VLC Streaming Guide - MkDocs Setup
+
+## Folder Structure (Now Complete!)
+
+```
+vlc-streaming-mkdocs/
+├── mkdocs.yml              # Configuration file
+├── README.md               # Project info
+└── docs/
+    ├── index.md            # Home page ✓
+    ├── troubleshooting.md  # Troubleshooting ✓
+    ├── resources.md        # Additional resources ✓
+    ├── images/             # Your screenshots go here
+    │   └── README.txt      # Instructions
+    └── setup/              # Setup guide sections
+        ├── prerequisites.md   ✓
+        ├── installation.md    ✓
+        ├── server-setup.md    ✓
+        ├── find-ip.md         ✓
+        └── client-connect.md  ✓
+```
+
+All markdown files are now in place! ✓
+
+## Quick Start
+
+### 1. Install MkDocs
+
+```bash
+pip install mkdocs mkdocs-material
+```
+
+### 2. Add Your Screenshots
+
+Place PNG files in `docs/images/`:
+- OpenNetworkStream.png
+- Details.png
+- NetworkURL.png
+- Transcoding.png
+
+(They're referenced in the docs, so they'll show up once you add them)
+
+### 3. Run Locally
+
+```bash
+cd vlc-streaming-mkdocs
+mkdocs serve
+```
+
+Visit: http://localhost:8000
+
+### 4. Build for Deployment
+
+```bash
+mkdocs build
+```
+
+Creates a `site/` folder ready to deploy.
+
+## Files You Received
+
+✓ mkdocs.yml - Configuration
+✓ docs/index.md - Home page
+✓ docs/troubleshooting.md - Troubleshooting guide
+✓ docs/resources.md - Resources & links
+✓ docs/setup/prerequisites.md - Prerequisites section
+✓ docs/setup/installation.md - Installation guide
+✓ docs/setup/server-setup.md - Server configuration
+✓ docs/setup/find-ip.md - Finding IP addresses
+✓ docs/setup/client-connect.md - Client connection guide
+
+## Next Steps
+
+1. Download and extract the vlc-streaming-mkdocs folder
+2. Add your screenshots to docs/images/
+3. Run `mkdocs serve`
+4. You're done!
+
+For more customization options, see the README.md file.
